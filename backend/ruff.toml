@@ -1,0 +1,29 @@
+# General
+line-length = 88
+target-version = "py312"
+
+# Source directories
+src = ["app", "tests"]
+
+# Linting
+[lint]
+select = [
+    "E",      # pycodestyle errors
+    "F",      # Pyflakes
+    "W",      # pycodestyle warnings
+    "I",      # Import sorting
+    "B",      # Bugbear
+    "UP",     # Pyupgrade
+    "SIM",    # Simplification
+    "N",      # Naming conventions
+]
+
+ignore = [
+    "E501",   # Line length handled by formatter
+]
+
+# Formatting
+[format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"

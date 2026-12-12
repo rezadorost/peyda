@@ -1,48 +1,43 @@
-
-peyda/
-│
-├── backend/
-│   ├── app/
-│   │   ├── main.py
-│   │   │
-│   │   ├── core/
-│   │   │   ├── config.py
-│   │   │   ├── database.py
-│   │   │   ├── security.py
-│   │   │   └── exceptions.py
-│   │   │
-│   │   ├── modules/
-│   │   │   ├── identity/
-│   │   │   ├── users/
-│   │   │   ├── providers/
-│   │   │   ├── categories/
-│   │   │   ├── locations/
-│   │   │   ├── reviews/
-│   │   │   ├── admin/
-│   │   │   ├── medical/
-│   │   │   ├── beauty/
-│   │   │   └── sports/
-│   │   │
-│   │   └── shared/
-│   │       ├── permissions/
-│   │       └── schemas/
-│   │
-│   ├── migrations/
-│   ├── tests/
-│   ├── pyproject.toml
-│   └── ruff.toml
-│
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
-├── docs/
-│   ├── architecture/
-│   ├── api/
-│   └── decisions/
-│
+.
+├── backend
+│   ├── app
+│   │   ├── core
+│   │   │   ├── config.py
+│   │   │   ├── database.py
+│   │   │   ├── exceptions.py
+│   │   │   └── security.py
+│   │   ├── main.py
+│   │   ├── modules
+│   │   │   ├── admin
+│   │   │   ├── beauty
+│   │   │   ├── categories
+│   │   │   ├── identity
+│   │   │   ├── locations
+│   │   │   ├── medical
+│   │   │   ├── providers
+│   │   │   ├── reviews
+│   │   │   ├── sports
+│   │   │   └── users
+│   │   └── shared
+│   │       ├── permissions
+│   │       └── schemas
+│   ├── migrations
+│   ├── pyproject.toml
+│   ├── ruff.toml
+│   └── tests
 ├── CLAUDE.md
 ├── docker-compose.yml
-├── .gitignore
-└── README.md
+├── docs
+│   ├── api
+│   ├── architecture
+│   └── decisions
+│       └── product_decisions_and_rules.md
+├── frontend
+│   ├── package.json
+│   ├── public
+│   └── src
+├── README.md
+├── tree.md
+└── tree.txt
+
+27 directories, 14 files

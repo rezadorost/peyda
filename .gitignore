@@ -1,0 +1,12 @@
+# Environment variables
+backend/.env
+
+# Python virtual environment
+backend/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Keep example configuration in Git
+!backend/.env.example
