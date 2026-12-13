@@ -1,12 +1,42 @@
-# Environment variables
-backend/.env
 
-# Python virtual environment
-backend/.venv/
+# Python virtual environments
+.venv/
+venv/
+env/
 
 # Python cache
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Keep example configuration in Git
-!backend/.env.example
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ruff
+.ruff_cache/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend dependencies
+node_modules/
+
+# Logs
+*.log

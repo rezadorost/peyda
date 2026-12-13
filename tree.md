@@ -23,6 +23,7 @@
 │   │       └── schemas
 │   ├── migrations
 │   ├── pyproject.toml
+│   ├── requirements.txt
 │   ├── ruff.toml
 │   └── tests
 ├── CLAUDE.md
@@ -40,4 +41,4 @@
 ├── tree.md
 └── tree.txt
 
-27 directories, 14 files
+27 directories, 15 files

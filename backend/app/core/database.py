@@ -1,13 +1,24 @@
 from collections.abc import Generator
 
-from app.core.config import settings
 from sqlalchemy import create_engine
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
-DATABASE_URL = settings.DATABASE_URL.get_secret_value()
+from app.core.config import settings
 
-engine = create_engine(DATABASE_URL)
-SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+
+class Base(DeclarativeBase):
+    pass
+
+
+engine = create_engine(
+    settings.DATABASE_URL.get_secret_value(),
+    pool_pre_ping=True,
+    echo=False,  # never echo SQL: statements/params may contain sensitive data
+)
+SessionLocal = sessionmaker(
+    bind=engine, class_=Session, autoflush=False, expire_on_commit=False
+)
+
 
 def get_db() -> Generator[Session, None, None]:
     db = SessionLocal()
@@ -15,6 +26,3 @@ def get_db() -> Generator[Session, None, None]:
         yield db
     finally:
         db.close()
-
-class Base(DeclarativeBase):
-    pass
